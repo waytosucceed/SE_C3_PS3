@@ -1,0 +1,176 @@
+{
+  "heading": "Even and Odd Numbers",
+  "topics": [
+    {
+      "heading": "Even and Odd Numbers",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which of the following numbers is odd and composite?",
+          "options": [
+            { "text": "25" },
+            { "text": "7" },
+            { "text": "19" },
+            { "text": "2" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 2,
+          "question": "Which of the following numbers has an odd number of factors?",
+          "options": [
+            { "text": "36" },
+            { "text": "49" },
+            { "text": "64" },
+            { "text": "All of the above" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 3,
+          "question": "What is the only even number that is also a prime?",
+          "options": [
+            { "text": "0" },
+            { "text": "4" },
+            { "text": "2" },
+            { "text": "6" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 4,
+          "question": "Which of these numbers cannot be expressed as the sum of two odd prime numbers?",
+          "options": [
+            { "text": "14" },
+            { "text": "24" },
+            { "text": "11" },
+            { "text": "20" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 5,
+          "question": "Which of the following pairs are co-prime but not both prime?",
+          "options": [
+            { "text": "(4, 7)" },
+            { "text": "(13, 15)" },
+            { "text": "(5, 9)" },
+            { "text": "All of the above" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 6,
+          "question": "Which of the following numbers is not composite?",
+          "options": [
+            { "text": "21" },
+            { "text": "51" },
+            { "text": "91" },
+            { "text": "97" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 7,
+          "question": "Which smallest number must be added to both 18 and 27 to make them co-prime?",
+          "options": [
+            { "text": "3" },
+            { "text": "2" },
+            { "text": "1" },
+            { "text": "5" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "What is the least number that must be subtracted from 85 to get a prime?",
+          "options": [
+            { "text": "4" },
+            { "text": "2" },
+            { "text": "6" },
+            { "text": "10" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 9,
+          "question": "Which of the following is the smallest odd number that is composite and not co-prime with 9?",
+          "options": [
+            { "text": "15" },
+            { "text": "21" },
+            { "text": "27" },
+            { "text": "33" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Which of the following statements about even numbers is false?",
+          "options": [
+            { "text": "An even number can be composite" },
+            { "text": "An even number can be a prime" },
+            { "text": "An even number can be co-prime with an odd number" },
+            { "text": "All even numbers are composite" }
+          ],
+          "answer": 3
+        },
+        {
+    "questionNo": 11,
+    "question": "Which of the following sets contains only composite numbers?",
+    "options": [
+      { "text": "1, 6, 8, 9" },
+      { "text": "6, 9, 13, 15" },
+      { "text": "4, 5, 8, 10" },
+      { "text": "6, 8, 9, 12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "Which least number must be added to both 20 and 27 to make the resulting numbers co-prime?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "What is the minimum number that must be subtracted from 91 to get a prime number?",
+    "options": [
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "6" },
+      { "text": "8" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which of these numbers is the smallest odd, composite, and not co-prime with 21?",
+    "options": [
+      { "text": "33" },
+      { "text": "35" },
+      { "text": "27" },
+      { "text": "39" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Which of the following statements is not always true about co-prime numbers?",
+    "options": [
+      { "text": "They are always consecutive numbers" },
+      { "text": "Their common factor is only 1" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 0
+  }
+      ]
+      
+    }
+  ]
+}
